@@ -70,7 +70,7 @@ The extension embeds one [socktainer](https://github.com/socktainer/socktainer) 
 
 Each entry also pins the SHA-256 checksum of the `socktainer.zip` archive of its socktainer release, as published by GitHub for the release asset. The build fails if a downloaded archive doesn't match its checksum, so a modified or corrupted archive is never embedded in the extension. The nightly workflow updates the versions and their checksums together. To change the supported versions by hand, run `pnpm update-socktainer-versions` (set `GITHUB_TOKEN` to avoid the GitHub API rate limit) or add the `sha256` of each new socktainer release to the file.
 
-To check which version is installed:
+Podman Desktop shows the installed version next to the **Apple** provider name, on the Dashboard and in **Settings** → **Resources**. You can also check it from a terminal:
 
 ```
 container system --version
