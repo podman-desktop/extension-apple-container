@@ -207,6 +207,9 @@ importers:
       '@podman-desktop/api':
         specifier: ^1.31.0
         version: 1.31.0
+      '@podman-desktop/api-mocks-vitest':
+        specifier: ^1.31.0
+        version: 1.31.0(vitest@5.1.2)
       '@podman-desktop/eslint-config':
         specifier: ^0.1.0
         version: 0.1.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -770,6 +773,11 @@ packages:
 
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
+
+  '@podman-desktop/api-mocks-vitest@1.31.0':
+    resolution: {integrity: sha512-hbSE3gUq+Ewhvu4gTexCCms2EPcqNg7wG7WOj85iUD5QXhr9IkfJwLgiJXhXaTIB22d/q4SiFv41O0xvTSyPmQ==}
+    peerDependencies:
+      vitest: '>=2.0.0'
 
   '@podman-desktop/api@1.31.0':
     resolution: {integrity: sha512-4aUPr1PLqoGIwC3L545mtntzFPWLz+19Ls12/jYzY/es9XAccuwPPvXBTUosW0JPhBwHxboSyLOpQ1vJxYrZ5w==}
@@ -3138,6 +3146,10 @@ snapshots:
     optional: true
 
   '@oxc-project/types@0.160.0': {}
+
+  '@podman-desktop/api-mocks-vitest@1.31.0(vitest@5.1.2)':
+    dependencies:
+      vitest: 5.1.2(@types/node@24.19.4)(@vitest/coverage-v8@5.1.2)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
 
   '@podman-desktop/api@1.31.0': {}
 
