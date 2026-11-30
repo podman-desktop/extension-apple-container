@@ -205,8 +205,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       '@podman-desktop/api':
-        specifier: ^1.30.7
-        version: 1.30.7
+        specifier: ^1.31.0
+        version: 1.31.0
       '@podman-desktop/eslint-config':
         specifier: ^0.1.0
         version: 0.1.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -771,8 +771,8 @@ packages:
   '@oxc-project/types@0.160.0':
     resolution: {integrity: sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==}
 
-  '@podman-desktop/api@1.30.7':
-    resolution: {integrity: sha512-QoHZ+dTKc8xQwc/45GJs/FUzuXApby0KJGpihqt+br7GDHAqpwJp1sTjZrhUZ8v1pkWBrDdutKASEbRZLvUMqQ==}
+  '@podman-desktop/api@1.31.0':
+    resolution: {integrity: sha512-4aUPr1PLqoGIwC3L545mtntzFPWLz+19Ls12/jYzY/es9XAccuwPPvXBTUosW0JPhBwHxboSyLOpQ1vJxYrZ5w==}
 
   '@podman-desktop/eslint-config@0.1.0':
     resolution: {integrity: sha512-u3AwhtAKSk8R4wJQRYl5iYzGSjUrZTwPtCN9tjaOiCyq5RsWW2UznBsRnZYtmnbO0sqOv0A6f9mcAh+/0AbGrw==}
@@ -3139,7 +3139,7 @@ snapshots:
 
   '@oxc-project/types@0.160.0': {}
 
-  '@podman-desktop/api@1.30.7': {}
+  '@podman-desktop/api@1.31.0': {}
 
   '@podman-desktop/eslint-config@0.1.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))':
     dependencies:
