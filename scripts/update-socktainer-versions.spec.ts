@@ -53,7 +53,7 @@ describe('computeChecksums', () => {
     assets,
   });
 
-  it('should map each socktainer version to the SHA-256 of its socktainer.zip asset', () => {
+  it('should add the SHA-256 of its socktainer.zip asset to each socktainer version', () => {
     expect.assertions(1);
 
     const releases = [
@@ -66,8 +66,8 @@ describe('computeChecksums', () => {
     ];
 
     expect(updater.computeChecksums({ '1.5': 'v1.5.1', '1.4': 'v1.4.0' }, releases)).toStrictEqual({
-      'v1.5.1': 'a'.repeat(64),
-      'v1.4.0': 'b'.repeat(64),
+      '1.5': { version: 'v1.5.1', sha256: 'a'.repeat(64) },
+      '1.4': { version: 'v1.4.0', sha256: 'b'.repeat(64) },
     });
   });
 

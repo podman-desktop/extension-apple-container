@@ -71,17 +71,20 @@ export class SocktainerVersionsUpdater {
     return Object.fromEntries(entries);
   }
 
-  // socktainer version -> SHA-256 of its socktainer.zip release asset, for each socktainer version in use
-  public computeChecksums(versions: Record<string, string>, socktainerReleases: Release[]): Record<string, string> {
-    const entries = Object.values(versions).map(tag => {
+  // Apple container minor version -> socktainer version and SHA-256 of its socktainer.zip release asset
+  public computeChecksums(
+    versions: Record<string, string>,
+    socktainerReleases: Release[],
+  ): Record<string, { version: string; sha256: string }> {
+    const entries = Object.entries(versions).map(([minor, version]) => {
       const asset = socktainerReleases
-        .find(release => release.tag_name === tag)
+        .find(release => release.tag_name === version)
         ?.assets.find(releaseAsset => releaseAsset.name === SOCKTAINER_ASSET);
       const sha256 = /^sha256:([\da-f]{64})$/.exec(asset?.digest ?? '')?.[1];
       if (!sha256) {
-        throw new Error(`No SHA-256 digest found for the ${SOCKTAINER_ASSET} asset of socktainer ${tag}`);
+        throw new Error(`No SHA-256 digest found for the ${SOCKTAINER_ASSET} asset of socktainer ${version}`);
       }
-      return [tag, sha256];
+      return [minor, { version, sha256 }];
     });
     return Object.fromEntries(entries);
   }
@@ -107,10 +110,7 @@ export class SocktainerVersionsUpdater {
     if (Object.keys(versions).length === 0) {
       throw new Error('No Apple container version with a socktainer counterpart found');
     }
-    const checksums = this.computeChecksums(versions, socktainerReleases);
-    const entries = Object.fromEntries(
-      Object.entries(versions).map(([minor, version]) => [minor, { version, sha256: checksums[version] }]),
-    );
+    const entries = this.computeChecksums(versions, socktainerReleases);
     await fs.promises.writeFile(versionsFile, `${JSON.stringify(entries, undefined, 2)}\n`);
     console.log('Updated', versionsFile, entries);
   }
