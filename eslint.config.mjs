@@ -104,7 +104,6 @@ export default [
       eqeqeq: 'error',
       'prefer-promise-reject-errors': 'error',
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', caughtErrors: 'none' }],
-      '@typescript-eslint/no-var-requires': 'off',
       '@typescript-eslint/consistent-type-imports': 'error',
       '@typescript-eslint/no-explicit-any': 'error',
       '@typescript-eslint/await-thenable': 'error',
@@ -128,21 +127,6 @@ export default [
       'sonarjs/deprecation': 'off',
       'sonarjs/todo-tag': 'off',
       'sonarjs/sonar-no-fallthrough': 'off',
-
-      /**
-       * Having a semicolon helps the optimizer interpret your code correctly.
-       * This avoids rare errors in optimized code.
-       * @see https://twitter.com/alex_kozack/status/1364210394328408066
-       */
-      semi: ['error', 'always'],
-      /**
-       * This will make the history of changes in the hit a little cleaner
-       */
-      'comma-dangle': ['warn', 'always-multiline'],
-      /**
-       * Just for beauty
-       */
-      quotes: ['error', 'single', { allowTemplateLiterals: true }],
 
       'capitalized-comments': 'error',
 
