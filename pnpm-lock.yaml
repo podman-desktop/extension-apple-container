@@ -184,8 +184,8 @@ importers:
   .:
     dependencies:
       inversify:
-        specifier: ^8.3.0
-        version: 8.3.0(reflect-metadata@0.2.2)
+        specifier: ^8.3.1
+        version: 8.3.1(reflect-metadata@0.2.2)
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.10
@@ -710,25 +710,25 @@ packages:
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
 
-  '@inversifyjs/common@2.0.2':
-    resolution: {integrity: sha512-k7bXb6SVHEfUarVwYW6eNVLWXUcCSJKb+ilTpJ4OL5az3eDpLbkEzlrYAEix14PvTdA+k/1RSw5DaBpvRu1GGw==}
+  '@inversifyjs/common@2.0.3':
+    resolution: {integrity: sha512-3epgNbpj4orh/c4I+4dtM1MYnUpeO/Bx9TAtsVxvejt1o38nszkinkY1N3/a3z39CQ5Uzew4sChNqtFGiPpCqw==}
 
-  '@inversifyjs/container@3.2.0':
-    resolution: {integrity: sha512-WZFPUbPxIC7zMNkUrSTXjBr91sYhHJF6Zk3bwZ6f3TDkO4wfmMO76eluXEFgOA+5ixRJn3u2hK7lpgXW6XhinQ==}
+  '@inversifyjs/container@3.2.1':
+    resolution: {integrity: sha512-jKJR06tNwv8jmUkktF/KCuzwK8Cm1uIjBA2fKK9evUIeLdL274B4ACBE0SCFNqvnaa8IpW2gWe7MLtP/vbpj1g==}
     peerDependencies:
       reflect-metadata: ~0.2.2
 
-  '@inversifyjs/core@15.1.0':
-    resolution: {integrity: sha512-aO3piH+DGqS2rUveiseTJWzsHlK++Tf9RaGbtEEM/XCGNmvxjFcCRG5gcxsBUEoGGec5xlu+oouD/ExpvoRhIQ==}
+  '@inversifyjs/core@15.1.1':
+    resolution: {integrity: sha512-Whr43dsVystWxTWZfX5xB3Wecr6Dy1nUrzr3gT+9EsNf7OOT2y59FnK/WHHtalwTouktFxUAb5E9ipmoEnGf/g==}
 
-  '@inversifyjs/plugin@0.3.2':
-    resolution: {integrity: sha512-1s3Jdnv/rtrTjN1WlfwLlNRUf5OJIaxvThIi05EkYhlxqZTsH1cfpR3INzEZyFyNTEf58eYdIvDh9J9iXiTtIg==}
+  '@inversifyjs/plugin@0.3.3':
+    resolution: {integrity: sha512-J/BsFLXyWg3k4M9kK9YmTFhKlymAB5BT1SUM8xuGMEQTscaIG3R43yLL8ajCAiXUpqwNfRSNNCkH8nkJ3TInmg==}
 
-  '@inversifyjs/prototype-utils@0.2.2':
-    resolution: {integrity: sha512-0Z8jXDuzT3gJ6o0lk9brfZJwlwdumDJIXKq8x52sDK0cymShYQ+C1MqqxSyDDiWKQBkrOHQ7cUW4kYk1h9Rpeg==}
+  '@inversifyjs/prototype-utils@0.2.3':
+    resolution: {integrity: sha512-00ni5i3AaBXKGir08ucNz7IgE3hLISkjyCMtK25Q2twmE2May05DXfAgXc43VbgFexqeubDuTnJ179on6gpeew==}
 
-  '@inversifyjs/reflect-metadata-utils@1.5.1':
-    resolution: {integrity: sha512-Vd8Twf20rbIQqGyH69wEHJN91JQ1jMbNp/ezdXqaagbgSyvfeWaZ0ULS0u/whfh2IXWbop+noFZZyLBhkXZ6nA==}
+  '@inversifyjs/reflect-metadata-utils@1.5.2':
+    resolution: {integrity: sha512-mfgrGQWG5yOzrZnn6wNz6VAYl5zEivJDYy1kOylSpfflOjYEAX4SqFbZ7r31cpHO5f8RsQDBhndVp/fFl8ehQw==}
     peerDependencies:
       reflect-metadata: ~0.2.2
 
@@ -1890,8 +1890,8 @@ packages:
     resolution: {integrity: sha512-4gd7VpWNQNB4UKKCFFVcp1AVv+FMOgs9NKzjHKusc8jTMhd5eL1NqQqOpE0KzMds804/yHlglp3uxgluOqAPLw==}
     engines: {node: '>= 0.4'}
 
-  inversify@8.3.0:
-    resolution: {integrity: sha512-ow0zbGCAjfklUjarM3vY6FE2UAwTj1fKGXo5a5HMBJ/9aKK0fZqxCu69ne2UzABfaCl/X+9F5kvV+K+jcM8UOA==}
+  inversify@8.3.1:
+    resolution: {integrity: sha512-qGKr0N7R3PH5X4DUS3HR/Rr0ItBi8p1QKe7r3X4wDm1BHlT3kfj10c3LI1HspDojbfainT0+DYMKu0qp4oAZ8Q==}
 
   is-array-buffer@3.0.5:
     resolution: {integrity: sha512-DDfANUiiG2wC1qawP66qlTugJeL5HyzMpfr8lLK+jMQirGzNod0B12cFB/9q838Ru27sBwfw78/rdoU7RERz6A==}
@@ -3134,31 +3134,31 @@ snapshots:
 
   '@humanwhocodes/retry@0.4.3': {}
 
-  '@inversifyjs/common@2.0.2': {}
+  '@inversifyjs/common@2.0.3': {}
 
-  '@inversifyjs/container@3.2.0(reflect-metadata@0.2.2)':
+  '@inversifyjs/container@3.2.1(reflect-metadata@0.2.2)':
     dependencies:
-      '@inversifyjs/common': 2.0.2
-      '@inversifyjs/core': 15.1.0(reflect-metadata@0.2.2)
-      '@inversifyjs/plugin': 0.3.2
-      '@inversifyjs/reflect-metadata-utils': 1.5.1(reflect-metadata@0.2.2)
+      '@inversifyjs/common': 2.0.3
+      '@inversifyjs/core': 15.1.1(reflect-metadata@0.2.2)
+      '@inversifyjs/plugin': 0.3.3
+      '@inversifyjs/reflect-metadata-utils': 1.5.2(reflect-metadata@0.2.2)
       reflect-metadata: 0.2.2
 
-  '@inversifyjs/core@15.1.0(reflect-metadata@0.2.2)':
+  '@inversifyjs/core@15.1.1(reflect-metadata@0.2.2)':
     dependencies:
-      '@inversifyjs/common': 2.0.2
-      '@inversifyjs/prototype-utils': 0.2.2
-      '@inversifyjs/reflect-metadata-utils': 1.5.1(reflect-metadata@0.2.2)
+      '@inversifyjs/common': 2.0.3
+      '@inversifyjs/prototype-utils': 0.2.3
+      '@inversifyjs/reflect-metadata-utils': 1.5.2(reflect-metadata@0.2.2)
     transitivePeerDependencies:
       - reflect-metadata
 
-  '@inversifyjs/plugin@0.3.2': {}
+  '@inversifyjs/plugin@0.3.3': {}
 
-  '@inversifyjs/prototype-utils@0.2.2':
+  '@inversifyjs/prototype-utils@0.2.3':
     dependencies:
-      '@inversifyjs/common': 2.0.2
+      '@inversifyjs/common': 2.0.3
 
-  '@inversifyjs/reflect-metadata-utils@1.5.1(reflect-metadata@0.2.2)':
+  '@inversifyjs/reflect-metadata-utils@1.5.2(reflect-metadata@0.2.2)':
     dependencies:
       reflect-metadata: 0.2.2
 
@@ -4375,11 +4375,11 @@ snapshots:
       hasown: 2.0.2
       side-channel: 1.1.0
 
-  inversify@8.3.0(reflect-metadata@0.2.2):
+  inversify@8.3.1(reflect-metadata@0.2.2):
     dependencies:
-      '@inversifyjs/common': 2.0.2
-      '@inversifyjs/container': 3.2.0(reflect-metadata@0.2.2)
-      '@inversifyjs/core': 15.1.0(reflect-metadata@0.2.2)
+      '@inversifyjs/common': 2.0.3
+      '@inversifyjs/container': 3.2.1(reflect-metadata@0.2.2)
+      '@inversifyjs/core': 15.1.1(reflect-metadata@0.2.2)
     transitivePeerDependencies:
       - reflect-metadata
 
