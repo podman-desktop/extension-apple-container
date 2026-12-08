@@ -15,7 +15,7 @@
 #
 # SPDX-License-Identifier: Apache-2.0
 
-FROM registry.access.redhat.com/ubi10/nodejs-24-minimal:1796253122@sha256:b1a1097c9c290637eb2aaee838e68edbe214d171d568e9b566879eb030709f4c AS builder
+FROM registry.access.redhat.com/ubi10/nodejs-24-minimal:1796662570@sha256:5b57e7c21c0bc05aa91c17c0029b38a95becde7b8db853e18e78dbfb21847102 AS builder
 
 WORKDIR /opt/app-root/src
 
