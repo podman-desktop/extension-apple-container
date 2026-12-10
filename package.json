@@ -60,7 +60,7 @@
     "eslint-plugin-unicorn": "^80.0.0",
     "globals": "^17.15.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.3",
+    "lint-staged": "^17.7.0",
     "tsx": "^4.23.15",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.74.0",
