@@ -36,6 +36,13 @@ import socktainerVersions from '../../socktainer-versions.json';
 
 vi.mock(import('node:path'));
 vi.mock(import('node:child_process'));
+// Fixed versions so the tests do not depend on the content of socktainer-versions.json
+vi.mock(import('../../socktainer-versions.json'), () => ({
+  default: {
+    '1.5': { version: 'v1.5.4', sha256: 'sha-1.5' },
+    '1.4': { version: 'v1.4.0', sha256: 'sha-1.4' },
+  } as unknown as typeof socktainerVersions,
+}));
 vi.useFakeTimers();
 
 const telemetryLoggerMock = {
